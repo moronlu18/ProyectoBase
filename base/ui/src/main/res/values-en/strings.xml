@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ok_button">Accept</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="delete_dialog_positive_text">Delete</string>
+
+    <string name="discard_button">Discard</string>
+    <string name="discard_message">Do you want to discard the changes?</string>
+
+    <!-- Content descriptions -->
+    <string name="up">Go up</string>
+    <string name="action_more">See more actions</string>
+
+    <!-- Domain -->
+    <string name="invoice_in_list_number">Invoice #%d</string>
+    <string name="value_status_pending">Pending</string>
+    <string name="value_status_paid">Paid</string>
+    <string name="value_status_overdue">Overdue</string>
+    <string name="value_estimate_status_open">Open</string>
+    <string name="value_estimate_status_invoiced">Invoiced</string>
+
+    <string name="empty_state_title">No %s yet</string>
+    <string name="empty_state_support_text">Tap the \'+\' button to create a new %s</string>
+    <string name="message_offline">You are offline</string>
+    <string name="titleDeleteDialog">Do you want to delete the selected item?</string>
+    <string name="titleConfirExitAppDialog">Are you sure you want to log out?</string>
+    <string name="otherOption">Others…</string>
+    <string name="noDataScreenValue">No data available</string>
+
+</resources>

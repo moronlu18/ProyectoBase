@@ -1,0 +1,4 @@
+En esta carpeta sólo de incluyen interfaces de repositorios llamados puertos.
+Son las puertas de entrada y salida al dominio, pero NO hay implementaciones, sólo interfaces.
+Se pone de ejemplo que todos los Repositorios que tengan acceso a cuentas de usuario (MySQL o Firebase),
+deben implementar los metodos: createAccount y getAccount.

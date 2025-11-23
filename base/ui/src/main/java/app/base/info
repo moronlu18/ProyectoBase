@@ -1,0 +1,7 @@
+Dentro de base/, el package ui/ agrupa componentes comunes de la interfaz, usados por múltiples pantallas.
+No es la UI completa del proyecto, sino elementos de UI que se reutilizan.
+1. Composables reutilizables (BaseButton, ErrorMessage..)
+2. Modelos de estado comunes: UiState, ErrorState, LoadingState
+3. Navegación base: modelos de rutas genéricas
+4. Temas y estilos base: tipografías, colores, formas, sombras, etc.
+
