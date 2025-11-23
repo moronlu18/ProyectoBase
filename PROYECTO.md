@@ -126,5 +126,34 @@ Módulos dedicados a implementaciones técnicas externas al dominio.
 
 ## 🧩 6. Módulos de Datos por Funcionalidad
 
-Ejemplos:
+Cada módulo `data.<feature>` implementa la lógica de acceso a datos de una funcionalidad concreta
+del proyecto Star Wars (conexión a SWAPI, mapeo de datos, y repositorios).
+
+El alumnado debe implementar los siguientes módulos:
+
+- `data.accountsignup/`
+- `data.accountsignin/`
+- `data.accountsettings/`
+
+- `data.filmcreation/`
+- `data.filmlist/`
+- `data.filmdetail/`
+
+- `data.personcreation/`
+- `data.personlist/`
+- `data.persondetail/`
+
+- `data.planetcreation/`
+- `data.planetlist/`
+- `data.planetdetail/`
+
+- `data.speciescreation/`
+- `data.specieslist/`
+- `data.speciesdetail/`
+
+Cada uno de estos módulos deberá encargarse de:
+- Definir sus DTOs remotos.
+- Implementar sus repositorios del dominio.
+- Crear sus mappers entre dominio ↔ datos.
+- Consumir SWAPI o la base de datos local según sea necesario.
 
